@@ -49,5 +49,5 @@ restart or change a server by yourself. Do not ask when a person pressed the but
 
 ## What Planner reads without your help
 
-From the panel: its schedules. From Byteprint: rules with a time of Automation, plans of Backups Plus, wipes of Tools for Rust and Saves, planned things
+From the panel: its schedules. From Bloxent: rules with a time of Automation, plans of Backups Plus, wipes of Tools for Rust and Saves, planned things
 of Tools for Project Zomboid, Terraria and Tools for ARK, and planned work in News. These are shown and lead to the page of that extension; they are changed there.

@@ -1,7 +1,7 @@
 import { Button, Card, Input, PageContentBlock, PageHeading, PanelLink, Select, Spinner, toast } from '@pterodactyl/sdk';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useDeferredValue, useEffect, useState } from 'react';
-import { Address } from './Address';
+import { Address } from './Feed';
 import { Place, useApi, type Conflict, type Does, type OwnerAbout, type Series } from './api';
 import { Bar, toneOf, useLook } from './Calendar';
 import { Hours } from './Hours';

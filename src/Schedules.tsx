@@ -6,7 +6,7 @@ import { useAddress } from './address';
 import { stopOf, useApi, type About, type Schedule, type Task } from './api';
 import { taskSays, when } from './phrases';
 import { ago, exactly, list, row } from './time';
-import { Time } from './Time';
+import { Time } from './When';
 import { Ask, Dot, Field, Pending, Plain, Sheet, useEmpty, Wrong } from './ui';
 import { useWords } from './words';
 

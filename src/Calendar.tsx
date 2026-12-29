@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight, TriangleAlert } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useAddress } from './address';
 import { useApi, type About, type Conflict, type Month as Data, type Run, type Series } from './api';
-import { Address } from './Address';
+import { Address } from './Feed';
 import { conflict as sentence, does, fromOf, nameOf, when } from './phrases';
 import { RunSteps, runTone } from './Past';
 import { ago, clock, dayOf, exactly, list, moment, months, saysDay, shift, span, weekOf } from './time';

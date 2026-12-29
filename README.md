@@ -2,11 +2,11 @@
 
 A calendar for your Pterodactyl game servers: every schedule, backup, restart and wipe in one place, a warning when two of them get in each other's way, and planned maintenance from the first warning to the check that the server is really up.
 
-Made by [Zrzur](https://zrzur.com/), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+Made by [Zrzur](https://zrzur.com/), part of [Bloxent](https://github.com/bloxent): extensions and a new look for Pterodactyl v2.
 
 ![The week of a server with its backups, restarts and planned work](art/page.webp)
 
-    byp install https://github.com/byteprinthq/planner
+    blx install https://github.com/bloxent/planner
 
 ## What you get
 
@@ -100,15 +100,15 @@ Choose servers or machines, all at once or one after the other, and how many at 
 
 You need Pterodactyl v2.
 
-**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/byteprinthq/planner/releases/latest). In the admin area open **Extensions**, press **Install**,
+**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/bloxent/planner/releases/latest). In the admin area open **Extensions**, press **Install**,
 choose the file and tick **Enable after install**. For an update do the same with the newer file; the panel asks before it replaces the old one.
 
-**With one press.** Our free page [Byteprint](https://github.com/byteprinthq/byteprint#install) in the admin area lists all our extensions, installs and updates them, and goes back when
+**With one press.** Our page [Bloxent](https://github.com/bloxent/bloxent#install) in the admin area lists all our extensions, installs and updates them, and goes back when
 you do not like a version. You bring it into the panel once.
 
-**With one line.** [byp](https://github.com/byteprinthq/byteprint) is our free tool for the machine the panel runs on. It installs, updates and takes back:
+**With one line.** [blx](https://github.com/bloxent/bloxent) is our tool for the machine the panel runs on. It installs, updates and takes back:
 
-    byp install https://github.com/byteprinthq/planner
+    blx install https://github.com/bloxent/planner
 
 The panel's scheduler and queue have to run, as in the panel's own Docker image. Without a queue the scheduler does planned work itself.
 
@@ -140,7 +140,7 @@ A key of the panel's API can do what its person can, except get a calendar addre
 ## Planned work, exactly
 
 - The warnings go into the console of the game at the minutes you choose. People of the server are told by e-mail or through
-  [Zrzur Bot](https://github.com/byteprinthq/zrzurbot) if you want, when it is planned, moved, called off and over. With News, administrators can also put up a note.
+  [Zrzur Bot](https://github.com/bloxent/zrzurbot) if you want, when it is planned, moved, called off and over. With News, administrators can also put up a note.
 - A server that was off before stays off afterwards.
 - "Check that it runs" counts only when the server has stayed on for a minute.
 - A backup step waits until the backup is finished.
@@ -157,7 +157,7 @@ A key of the panel's API can do what its person can, except get a calendar addre
 Planner reads times of Automation, Backups Plus, Tools for Rust, Saves, Tools for Project Zomboid, Terraria, Tools for ARK and News when they are installed. They are changed on their own pages; the entry leads there.
 Your own extension can put its times into the calendar too: [docs/for-extensions.md](docs/for-extensions.md).
 
-With [Plans](https://github.com/byteprinthq/plans) you close Planner for some eggs or servers, set how much work may be planned at once for a server, and whether there are calendar addresses. Without Plans nothing changes.
+With [Plans](https://github.com/bloxent/plans) you close Planner for some eggs or servers, set how much work may be planned at once for a server, and whether there are calendar addresses. Without Plans nothing changes.
 
 ## What leaves your panel
 
@@ -198,7 +198,7 @@ Spreading moved 979 backups and restarts from 500 at one minute to 22 at most.
 
 ## Remove it
 
-    byp remove planner
+    blx remove planner
 
 The schedules stay as they are: they belong to the panel. Those you made in another time zone than the panel's go on by their cron line, so they move by an hour at the next change of summer time. The history, planned work and calendar addresses are deleted.
 
@@ -207,14 +207,14 @@ with `plnr_`, and in `migrations` the row that ends in `create_plnr_tables`. Swi
 
 ## Build it yourself
 
-    byp dev
+    blx dev
 
 Tests: `bash tests/run.sh <panel container>` on a panel made for tests, never on one people use. With the names of two of its servers it also tries planned work on a real Wings, and `tests/real.sh`
 restarts the panel in the middle of one.
 
 ## Made by Zrzur
 
-This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+This is part of [Bloxent](https://github.com/bloxent), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
 Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
@@ -228,3 +228,5 @@ Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zr
 - Parts that came from others keep their own licence. They are named in the file.
 
 The source is open to read; it is not "open source" in the sense of the Open Source Initiative, because of the third point.
+
+The line "Bloxent by Zrzur" has to stay visible. Where it is removed or hidden, the extensions of Bloxent stop until it is back. The panel, its servers and its files are not touched, and nothing is sent to us. Other changes to the code are allowed as the license says.
